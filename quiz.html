@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Skill Assessment</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="brand">Skill Assessment</div>
+<nav>
+<button onclick="go('dashboard.html')">⬅ Back</button>
+<button onclick="logout()">🚪 Logout</button>
+</nav>
+</header>
+
+<div class="grid">
+<button class="skill" onclick="selectSkill('medical')">🩺 Medical</button>
+<button class="skill" onclick="selectSkill('tech')">💻 Technology</button>
+<button class="skill" onclick="selectSkill('creative')">🎨 Creative</button>
+<button class="skill" onclick="selectSkill('business')">💼 Business</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

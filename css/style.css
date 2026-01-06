@@ -1,0 +1,37 @@
+
+body{margin:0;font-family:Segoe UI,sans-serif;font-size:22px;background:#f6fff9}
+.center{display:flex;justify-content:center;align-items:center;height:100vh}
+.bg{background:linear-gradient(135deg,#c9f5d8,#f6fff9)}
+.login-card{background:white;padding:50px;border-radius:24px;width:400px;text-align:center;box-shadow:0 12px 32px rgba(0,0,0,.15)}
+.logo{color:#2bb673;font-size:36px}
+.tag{color:#4a8f65}
+header{background:linear-gradient(90deg,#7ED957,#4fd18b);padding:18px 32px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-size:26px;font-weight:700;color:#064420}
+nav button{margin-left:14px}
+input,select{width:100%;padding:16px;margin:14px 0;border-radius:16px;border:1px solid #ccc;font-size:20px}
+button{padding:16px 26px;border:none;border-radius:16px;font-size:20px;cursor:pointer}
+.primary{background:#2bb673;color:white}
+button:hover{background:#bff3d0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:34px;padding:50px}
+.skill{background:white;box-shadow:0 10px 22px rgba(0,0,0,.12)}
+.skill:hover{outline:4px solid #7ED957}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:30px}
+.stat{background:white;padding:30px;border-radius:20px;text-align:center}
+.chart-box{background:white;margin:0 40px 40px;padding:20px;border-radius:18px}
+.small-chart{max-width:500px;margin:auto}
+.roadmap-wrapper{display:flex;justify-content:center;padding:50px}
+.roadmap{list-style:none;width:700px;padding:0;margin:0}
+.roadmap li{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ background:white;
+ padding:24px 28px;
+ margin:20px 0;
+ border-radius:18px;
+ border-left:12px solid #7ED957;
+ box-shadow:0 8px 20px rgba(0,0,0,.1)
+}
+.step-text{font-size:22px;font-weight:500}
+.step-check{transform:scale(1.6);accent-color:#2bb673}
+.hint{font-size:15px;color:#666}
